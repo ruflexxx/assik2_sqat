@@ -1,0 +1,24 @@
+
+> radmir_selenium_assik2@1.0.0 test
+> mocha test --timeout 60000
+
+
+
+  Book a flight (blazedemo)
+      booking id: 1797621549262
+    ✔ should book a flight from Paris to London (3584ms)
+
+  Login / Logout test (automationexercise)
+      create account: User created!
+    ✔ should not login with wrong password (4906ms)
+    ✔ should login with correct email and password (7699ms)
+    ✔ should logout (2246ms)
+
+  Search test (automationexercise)
+      found products: 3
+    ✔ should find products when I search "jeans" (6455ms)
+    ✔ should show nothing for a word that does not exist (4103ms)
+
+
+  6 passing (33s)
+
